@@ -81,6 +81,9 @@
   --green-08:  rgba(125, 212, 170, 0.08);
   --green-12:  rgba(125, 212, 170, 0.12);
   --green-20:  rgba(125, 212, 170, 0.20);
+  /* Status and neutral washes: a pending badge or chip, a quiet neutral one. */
+  --gold-12:   rgba(212, 184, 74, 0.12);  /* --gold at .12 */
+  --grey-14:   rgba(152, 144, 176, 0.14); /* --text-tertiary at .14 */
 
   /* ---- Semantic aliases ---- */
   --bg-page:    var(--canvas);
