@@ -1,6 +1,6 @@
 {
   "name": "@metrifi/brand",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "MetriFi's \"Instrument\" design system: design tokens, base styles, components and brand assets. The single source of truth for every MetriFi property, marketing and product.",
   "license": "UNLICENSED",
   "private": false,

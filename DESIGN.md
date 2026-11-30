@@ -109,7 +109,8 @@ different things in different consumers. Placeholders are text and need 4.5:1, s
 ### Hairlines and washes
 Borders are **white at low alpha**, never solid grays: `--line-faint` (.06), `--line` (.08),
 `--line-soft` (.10), `--line-strong` (.14). Tinted backgrounds use the wash tokens
-(`--violet-08/12/20`, `--green-08/12/20`); selection is `--violet-20`.
+(`--violet-08/12/20`, `--green-08/12/20`); selection is `--violet-20`. A pending or warning badge
+sits on `--gold-12` (`--gold` at .12), and a quiet neutral one on `--grey-14` (`--text-tertiary` at .14).
 
 **Anything you can operate takes `--control-edge` (.35) instead.** WCAG 2.1 SC 1.4.11 wants 3:1
 between a control's visual boundary and its background; the hairline ramp tops out at 1.44:1 on
@@ -365,3 +366,13 @@ For a property moving up from 0.x:
    `--z-*` layers; `.eyebrow`, `.field-label`, and the recipe classes.
 
 No palette color changed.
+
+---
+
+## 12. What changed in v1.1.0
+
+Additive, so nothing moves for a property that bumps its pin.
+
+1. **New washes**: `--gold-12` (`rgba(212, 184, 74, 0.12)`) and `--grey-14`
+   (`rgba(152, 144, 176, 0.14)`), for pending and neutral badges. The platform's launch page
+   defined both locally before.
